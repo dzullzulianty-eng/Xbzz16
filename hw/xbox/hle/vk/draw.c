@@ -24,6 +24,7 @@
 #include "hw/xbox/hle/shader/vattr.h"
 #include "hw/xbox/hle/shader/vsh.h"
 #include "hw/xbox/hle/vk/back_int.h"
+#include "native/hle/render_scale.h"
 #include "hw/xbox/hle/vk/batch.h"
 #include "hw/xbox/hle/vk/quirks.h"
 #include "hw/xbox/hle/vk/guest_ram.h"

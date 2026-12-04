@@ -12,6 +12,7 @@ on:
       - "tools/native/**"
       - ".github/workflows/android-build.yml"
       - "mods/**"
+      - "tools/mods/**"
 
 permissions:
   contents: read
